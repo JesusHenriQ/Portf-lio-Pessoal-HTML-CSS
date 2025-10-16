@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio-Henrique Jesus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navegacao">
+        <ul class="menu">
+            <li><a href="#inicio" class="menu-link">Início</a></li>
+            <li><a href="#sobre" class="menu-link">Sobre</a></li>
+            <li><a href="#projetos" class="menu-link">Projetos</a></li>
+            <li><a href="#contatos" class="menu-link">Contatos</a></li>
+        </ul>
+    </nav>
+    
+    <main id="inicio" class="cabecalho">
+        <div>
+            <img src="imagens/perfil.jpg" alt="Foto de perfil de Henrique Jesus" class="foto-perfil">
+            <h1>Henrique Jesus</h1>
+            <p class="cabecalho-sub-titulo">Desenvolvedor Web</p>
+        </div>
+    </main>
+    
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">Sou Desenvolvedor Web com paixão por transformar ideias em soluções digitais funcionais e intuitivas. Tenho experiência no desenvolvimento de sites responsivos, aplicações web modernas e interfaces otimizadas para a melhor experiência do usuário.</p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        
+        <div class="projetos-caixa">
+            <div>
+                <img src="imagens/projeto01.png" alt="Imagem do projeto Unes Universidade" class="projetos-imagens">
+                <h3 class="info-projetos">Unes Universidade</h3>
+                <p class="paragrafo-projetos">O site da Universidade UNES foi desenvolvido como parte de um projeto acadêmico com o objetivo de criar uma plataforma funcional e moderna para simular a presença online de uma instituição de ensino superior.</p>
+            </div>
+        </div>
+
+        <div class="projetos-caixa">
+            <div>
+                <img src="imagens/projeto02.png" alt="Imagem do projeto Serviços Operacionais" class="projetos-imagens">
+                <h3 class="info-projetos">Serviços Operacionais</h3>
+                <p>A vigilância patrimonial do Grupo SEGOPE envolve um conjunto de atividades que procura controlar os riscos ao património e a integridade física das pessoas, seguindo sempre normas e procedimentos criteriosos que atendem na íntegra a Legislação da Segurança Privada.</p>
+            </div>
+        </div>
+
+        <div class="projetos-caixa">
+            <div>
+                <img src="imagens/projeto03.png" alt="Imagem do projeto Fecaf Music" class="projetos-imagens">
+                <h3 class="info-projetos">Fecaf Music</h3>
+                <p>Aqui, a música é mais do que som — é emoção, identidade e conexão. Este é o espaço onde você encontra tudo que move o nosso coração e embala nossos dias: artistas incríveis, playlists exclusivas, lançamentos, curiosidades e muito mais.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatos-titulo">Contatos</h2>
+        <form class="formulario-contato" id="formulario">
+            <div class="grupo-form">
+                <input type="text" name="nome" placeholder="Nome" class="campo-form" required>
+            </div>
+            <div class="grupo-form">
+                <textarea name="mensagem" class="text-form" placeholder="Digite sua Mensagem" required></textarea>
+            </div>
+            <div class="grupo-form">
+                <button type="submit" class="botao-form">Enviar</button>
+            </div>
+        </form>
+    </section>
+
+</body>
+</html>
